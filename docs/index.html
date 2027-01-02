@@ -1,0 +1,32 @@
+<!doctype html><html lang='id'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>SawahSweater</title><style>
+body{font-family:ui-rounded,system-ui,sans-serif;margin:0;padding:16px;color:#1d1033;
+ background:repeating-linear-gradient(45deg,#ff2e88 0 28px,#ffd23f 28px 56px,#2ec4b6 56px 84px,#7b2ff7 84px 112px)}
+body.waras{background:#f6f4ef;color:#222}
+.card{max-width:760px;margin:14px auto;background:#fffdf5;border:4px dashed #7b2ff7;border-radius:22px;
+ padding:18px 20px;box-shadow:8px 8px 0 #1d1033}
+body.waras .card{border:1px solid #ccc;box-shadow:none;background:#fff}
+h1{margin:.1em 0;font-size:2rem} .sub{opacity:.8}
+.task{border:3px solid #2ec4b6;border-radius:14px;padding:10px 12px;margin:10px 0;background:#fff}
+.task.hot{border-color:#ff2e88;background:#fff0f6}
+.badge{display:inline-block;background:#ffd23f;border:2px solid #1d1033;border-radius:999px;
+ padding:1px 10px;font-weight:700;transform:rotate(-2deg)}
+button,.btn{background:#ff2e88;color:#fff;border:3px solid #1d1033;border-radius:999px;
+ padding:9px 18px;font-weight:800;cursor:pointer;text-decoration:none;display:inline-block}
+.meter{height:26px;border:3px solid #1d1033;border-radius:999px;overflow:hidden;background:#eee}
+.meter>div{height:100%;background:repeating-linear-gradient(90deg,#2ec4b6 0 14px,#ffd23f 14px 28px)}
+table{width:100%;border-collapse:collapse;font-size:.85rem}td,th{border-bottom:1px solid #ddd;padding:5px;text-align:left}
+marquee{font-weight:800;color:#fff;text-shadow:2px 2px 0 #1d1033}
+</style></head><body><marquee>🧶 SAWAH SWEATER 🧶 hemat kuota 🧶 tidur = $0 🧶 ugly on purpose 🧶</marquee><div class='card'><b>Static backup mirror (2 Jan 2027).</b> The original Sprite demo went offline when Fly's $1 no-card trial credit expired; no card was added. This mirror was rendered from the same app.py and the repo's GitHub Issues, with deadlines as committed in briefs/2027-01-01.md. Proof of the live connector syncs is in <a href='https://github.com/Eday25/sawahsweater/tree/main/briefs'>briefs/</a>.</div><div class='card'><h1>🧶 SawahSweater</h1>
+    <p class='sub'>Personal agent hemat kuota di Fly.io Sprite. Tugas masuk lewat GitHub Issues
+    (<a href='https://github.com/Eday25/sawahsweater'>Eday25/sawahsweater</a>), brief keluar tiap hari. Kuota HP habis, deadline tetap ingat.</p>
+    <p>Sync terakhir: <b>mirror rendered 2027-01-02 from live GitHub Issues; original Sprite connector syncs 26 Dec &amp; 1 Jan (briefs/ in repo)</b><br>
+    Jalur data: <b>sprites-connector:github (original Sprite); this static mirror via public GitHub API</b> — token GitHub tidak pernah masuk Sprite ini.</p>
+    <p><i>Sync button lives on the Sprite version; this mirror is a snapshot.</i></p><form><button type='button' disabled>🔄 Sync (Sprite only)</button>
+    <button type='button' onclick='toggleWaras()'>sweater / waras mode</button></form>
+    <h2>Brief hari ini</h2><div class='task hot'><span class='badge'>#2</span>  <a href='https://github.com/Eday25/sawahsweater/issues/2'>Besok jam 09:00 cek challenge partner Hack-mas, budget Rp0</a><br>⏰ LEWAT 3 jam lalu · budget <b>Rp0</b></div><div class='task hot'><span class='badge'>#3</span> ⭐ <a href='https://github.com/Eday25/sawahsweater/issues/3'>2027-01-02 jam 15:00 deadline keras Hack-mas, budget Rp0, penting</a><br>⏰ 2 jam 26 menit lagi · budget <b>Rp0</b></div><div class='task hot'><span class='badge'>#1</span> ⭐ <a href='https://github.com/Eday25/sawahsweater/issues/1'>Besok jam 19:00 submit Hack-mas, budget Rp0, penting!</a><br>⏰ 6 jam 26 menit lagi · budget <b>Rp0</b></div>
+    <h2>Sisa napas kredit $1 (estimasi)</h2>
+    <div class='meter'><div style='width:93.0%'></div></div>
+    <p>Terpakai ±$0.070 · sisa ±$0.930 dari kredit $1 tanpa kartu.
+    Estimasi dari tarif resmi Sprite; halaman Billing Fly.io yang benar.</p>
+    <p><a class='btn' href='brief.md'>brief.md</a> <a class='btn' href='audit.html'>audit connector</a>
+    <a class='btn' href='about.html'>tentang / sleep-wake</a></p></div><script>if(localStorage.waras)document.body.classList.add('waras');function toggleWaras(){document.body.classList.toggle('waras');localStorage.waras=document.body.classList.contains('waras')?'1':''}</script></body></html>
