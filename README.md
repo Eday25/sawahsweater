@@ -2,7 +2,7 @@
 
 A personal agent that lives on a Fly.io Sprite, built during Fly.io Hack-mas (26 Dec 2026 – 1 Jan 2027).
 
-**Demo:** https://sawahsweater-caloj.sprites.app · **Built with:** Python 3 standard library only — no dependencies, no paid model API.
+**Demo (backup mirror):** https://eday25.github.io/sawahsweater/ — original Sprite demo https://sawahsweater-caloj.sprites.app went offline after Fly's $1 no-card trial credit expired (no card added); this static mirror was rendered from the same app.py + GitHub Issues · **Built with:** Python 3 standard library only — no dependencies, no paid model API.
 
 ## Why
 My phone quota runs out. My deadlines don't. SawahSweater remembers for me: I open a GitHub Issue like
